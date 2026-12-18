@@ -1,6 +1,6 @@
 # NetScope
 
-[![CI](https://github.com/jayemabu-spec/netscope-network-protocol-analyzer/actions/workflows/ci.yml/badge.svg)](https://github.com/jayemabu-spec/netscope-network-protocol-analyzer/actions/workflows/ci.yml)
+[![CI](https://github.com/fairooz-rubayet/netscope-network-protocol-analyzer/actions/workflows/ci.yml/badge.svg)](https://github.com/fairooz-rubayet/netscope-network-protocol-analyzer/actions/workflows/ci.yml)
 [![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/downloads/)
 [![C++17](https://img.shields.io/badge/C%2B%2B-17-blue.svg)](cpp/pcapinfo.cpp)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
@@ -18,7 +18,7 @@ needs no privileges or third-party libraries; a C++17 companion tool
 ## Quick start
 
 ```bash
-git clone https://github.com/jayemabu-spec/netscope-network-protocol-analyzer.git
+git clone https://github.com/fairooz-rubayet/netscope-network-protocol-analyzer.git
 cd netscope-network-protocol-analyzer
 pip install -e ".[test]"   # plain `pip install -e .` skips the test deps
 

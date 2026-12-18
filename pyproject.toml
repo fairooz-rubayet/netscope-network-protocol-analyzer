@@ -9,7 +9,7 @@ description = "NetScope: offline network protocol analyzer for PCAP files (Ether
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.9"
-authors = [{ name = "jayemabu-spec" }]
+authors = [{ name = "fairooz-rubayet" }]
 keywords = ["networking", "pcap", "packet-analyzer", "wireshark", "dns", "http", "protocol-analysis"]
 classifiers = [
     "Development Status :: 4 - Beta",
@@ -28,8 +28,8 @@ live = ["scapy>=2.5"]
 netscope = "netscope.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/jayemabu-spec/netscope-network-protocol-analyzer"
-Repository = "https://github.com/jayemabu-spec/netscope-network-protocol-analyzer"
+Homepage = "https://github.com/fairooz-rubayet/netscope-network-protocol-analyzer"
+Repository = "https://github.com/fairooz-rubayet/netscope-network-protocol-analyzer"
 
 [tool.setuptools.packages.find]
 where = ["src"]
