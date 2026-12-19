@@ -5,7 +5,7 @@
 [![C++17](https://img.shields.io/badge/C%2B%2B-17-blue.svg)](cpp/pcapinfo.cpp)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
-**NetScope: a network protocol analyzer for PCAP files** — Ethernet/IPv4/IPv6
+**NetScope: a network protocol analyzer for PCAP files**, Ethernet/IPv4/IPv6
 parsing, TCP/UDP/ICMP decoding, DNS and HTTP dissection, a Wireshark-style
 filter language, protocol statistics, and JSON reports. Offline analysis
 needs no privileges or third-party libraries; a C++17 companion tool
@@ -53,20 +53,20 @@ flowchart LR
     F --> G[CLI summary / JSON export]
 ```
 
-1. **PCAP reader** — all four classic-PCAP magic variants (µs/ns, either
+1. **PCAP reader**, all four classic-PCAP magic variants (µs/ns, either
    byte order), strict truncation checks.
-2. **Parsers** — Ethernet (incl. 802.1Q VLAN), Linux cooked/raw/bloopback
+2. **Parsers**, Ethernet (incl. 802.1Q VLAN), Linux cooked/raw/bloopback
    link types, IPv4, IPv6 with extension-header walking, TCP/UDP/ICMP,
    ARP. Malformed frames are flagged per-packet (`malformed`, `errors`)
    instead of aborting the analysis.
-3. **Dissectors** — DNS (questions, answers incl. compression pointers,
+3. **Dissectors**, DNS (questions, answers incl. compression pointers,
    A/AAAA/CNAME/NS/MX/TXT/SRV) and HTTP requests/responses (method,
    target, status, key headers).
-4. **Filters** — `tcp`, `udp`, `icmp`, `arp`, `dns`, `http`, `ip`,
+4. **Filters**, `tcp`, `udp`, `icmp`, `arp`, `dns`, `http`, `ip`,
    `port`/`src port`/`dst port`, `host`/`src host`/`dst host`,
    `net`/`src net`/`dst net` (CIDR), combined with `and`/`or`/`not` and
    parentheses. Example: `udp and dst port 53`, `not arp and host 8.8.8.8`.
-5. **Statistics** — packet/byte totals, duration, malformed count,
+5. **Statistics**, packet/byte totals, duration, malformed count,
    protocol distribution at every layer, top talkers by bytes, and a
    per-packet JSON-ready summary.
 
@@ -96,7 +96,7 @@ demo OK: all checks passed
 The sample capture (`netscope sample`, also committed as
 `examples/example.pcap`) contains an ARP request, a DNS
 query/response, an HTTP request/response, an ICMP echo, and a plain
-UDP datagram — all with correct IP/TCP/UDP/ICMP checksums.
+UDP datagram, all with correct IP/TCP/UDP/ICMP checksums.
 
 ## C++ component: `pcapinfo`
 
@@ -153,7 +153,7 @@ builds/tests `pcapinfo` on Ubuntu.
 
 ## Limitations and future work
 
-- Classic PCAP only — **PCAPNG** files are not yet supported.
+- Classic PCAP only, **PCAPNG** files are not yet supported.
 - No TCP stream reassembly or IPv4/IPv6 fragment reassembly; HTTP
   dissection sees individual segment payloads (the sample uses
   single-segment messages).
